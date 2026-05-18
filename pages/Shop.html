@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | ShopEase</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/stye.css">
+</head>
+<body>
+  <header class="page-banner bg-secondary text-white py-5">
+    <div class="container text-center">
+      <p class="text-uppercase mb-2 small text-white-50">Shop</p>
+      <h1 class="display-6 fw-bold">Browse products, filter your search, and find the perfect item.</h1>
+      <p class="lead text-white-75">Easy browsing, multiple categories, and fast checkout options for every shopper.</p>
+    </div>
+  </header>
+   <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">ShopEase</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="Shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="productdetails.html">Product Details</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <form class="d-flex">
+                <div class="input-group">
+                    <input class="form-control form-control-lg" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-primary px-4" type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <aside class="col-lg-3">
+          <div class="card shop-sidebar p-3 mb-4">
+            <h5 class="mb-3">Search</h5>
+            <div class="mb-4">
+              <input type="search" class="form-control" placeholder="Search products...">
+            </div>
+            <h5 class="mb-3">Filters</h5>
+            <div class="mb-4">
+              <label class="form-label">Category</label>
+           
+            </div>
+   
+            <div class="mb-4">
+              <label class="form-label">Color</label>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="filter-chip">Black</span>
+                <span class="filter-chip">White</span>
+                <span class="filter-chip">Blue</span>
+                <span class="filter-chip">Green</span>
+              </div>
+            </div>
+            <div>
+              <label class="form-label">Size</label>
+     
+            </div>
+          </div>
+    
+        </aside>
+
+        <section class="col-lg-9">
+          <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between mb-4 gap-3">
+            <div>
+              <p class="text-muted mb-1">Showing 12 products</p>
+              <h2 class="h5 mb-0">All Products</h2>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <label class="visually-hidden" for="sortSelect">Sort by</label>
+              <select id="sortSelect" class="form-select form-select-sm">
+                <option selected>Sort by popularity</option>
+                <option>Newest arrivals</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row g-4 product-grid">
+            <article class="col-md-6 col-xl-4">
+              <div class="card product-card h-100">
+                <img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top" alt="Wireless Headphones">
+                <div class="card-body">
+                  <span class="badge bg-primary mb-2">Electronics</span>
+                  <h5 class="card-title">Wireless Headphones</h5>
+                  <p class="text-muted mb-3">Noise-cancelling audio for travel and work.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">$89.00</span>
+                    <a href="productdetails.html" class="btn btn-outline-primary btn-sm">View</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-xl-4">
+              <div class="card product-card h-100">
+                <img src="https://images.pexels.com/photos/8454524/pexels-photo-8454524.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top" alt="Bluetooth Speaker">
+                <div class="card-body">
+                  <span class="badge bg-primary mb-2">Electronics</span>
+                  <h5 class="card-title">Bluetooth Speaker</h5>
+                  <p class="text-muted mb-3">Portable sound with premium bass.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">$59.00</span>
+                    <a href="productdetails.html" class="btn btn-outline-primary btn-sm">View</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-xl-4">
+              <div class="card product-card h-100">
+                <img src="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top" alt="Smartwatch">
+                <div class="card-body">
+                  <span class="badge bg-primary mb-2">Fashion</span>
+                  <h5 class="card-title">Smartwatch</h5>
+                  <p class="text-muted mb-3">Track activity and stay connected.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">$119.00</span>
+                    <a href="productdetails.html" class="btn btn-outline-primary btn-sm">View</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-xl-4">
+              <div class="card product-card h-100">
+                <img src="https://images.pexels.com/photos/8454315/pexels-photo-8454315.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top" alt="Leather Bag">
+                <div class="card-body">
+                  <span class="badge bg-primary mb-2">Fashion</span>
+                  <h5 class="card-title">Leather Bag</h5>
+                  <p class="text-muted mb-3">Classic design for daily essentials.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">$89.00</span>
+                    <a href="productdetails.html" class="btn btn-outline-primary btn-sm">View</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-xl-4">
+              <div class="card product-card h-100">
+                <img src="https://images.pexels.com/photos/4496932/pexels-photo-4496932.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top" alt="Fitness Band">
+                <div class="card-body">
+                  <span class="badge bg-primary mb-2">Fitness</span>
+                  <h5 class="card-title">Fitness Band</h5>
+                  <p class="text-muted mb-3">Track health goals with ease.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">$69.00</span>
+                    <a href="productdetails.html" class="btn btn-outline-primary btn-sm">View</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-xl-4">
+              <div class="card product-card h-100">
+                <img src="https://images.pexels.com/photos/3945657/pexels-photo-3945657.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top" alt="Home Lamp">
+                <div class="card-body">
+                  <span class="badge bg-primary mb-2">Home</span>
+                  <h5 class="card-title">Smart Home Lamp</h5>
+                  <p class="text-muted mb-3">Ambient lighting with smart controls.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">$49.00</span>
+                    <a href="productdetails.html" class="btn btn-outline-primary btn-sm">View</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <nav aria-label="Page navigation" class="mt-5">
+            <ul class="pagination justify-content-center">
+              <li class="page-item disabled"><a class="page-link" href="#" tabindex="-1">Previous</a></li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item"><a class="page-link" href="#">Next</a></li>
+            </ul>
+          </nav>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer py-4 text-light">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold">ShopEase</h5>
+          <p class="text-muted">Premium shopping experience with curated products and reliable service.</p>
+        </div>
+        <div class="col-md-2">
+          <h6 class="fw-bold">Company</h6>
+          <ul class="list-unstyled">
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2">
+          <h6 class="fw-bold">Support</h6>
+          <ul class="list-unstyled">
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold">Contact</h6>
+          <p class="text-muted mb-1">help@example.com</p>
+          <p class="text-muted">+1 (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="text-center mt-4 small text-muted">© 2026 ShopEase. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
